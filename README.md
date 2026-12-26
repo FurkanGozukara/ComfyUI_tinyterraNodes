@@ -1,3 +1,56 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# tinyterraNodes for ComfyUI: Pipe Nodes, XYZ Plots and Image Viewer
+
+**A custom node pack for ComfyUI by TinyTerra with pipe loaders and samplers, XYZ plots to compare settings, and a fullscreen viewer for the images a node has made.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the SECourses 1-click installers, files and updates from Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [TinyTerra/ComfyUI_tinyterraNodes](https://github.com/TinyTerra/ComfyUI_tinyterraNodes)
+
+tinyterraNodes is a node pack for ComfyUI made by TinyTerra. Its pipe nodes carry the model, prompts and settings through one wire, its XYZ plot compares values side by side, and its viewer opens the images of a node in fullscreen or in a separate window.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><img src="https://img.youtube.com/vi/nxsCBTcCVp4/maxresdefault.jpg" width="100%" alt="Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows"></a><br><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><b>Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows</b></a><br><a href="https://furkangozukara.com/videos/comfyui-for-beginners-install-it-then-create-and-edit-ai-images-with/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=sdD3--WbHZk"><img src="https://img.youtube.com/vi/sdD3--WbHZk/maxresdefault.jpg" width="100%" alt="How to Update ComfyUI to V147 and SwarmUI on Windows: Zips, Bat Files, Models &amp; Presets"></a><br><a href="https://www.youtube.com/watch?v=sdD3--WbHZk"><b>How to Update ComfyUI to V147 and SwarmUI on Windows: Zips, Bat Files, Models &amp; Presets</b></a><br><a href="https://furkangozukara.com/videos/don-t-reinstall-comfyui-update-comfyui-swarmui-models-and-presets-the/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [ComfyUI 1-Click Installer With Sage Attention on Windows: Install, Launch and Update](https://furkangozukara.com/guides/comfyui-1-click-install-sage-attention-windows/): Install ComfyUI on Windows with the 1-click installer: Sage Attention, Triton, xFormers and Flash Attention on Torch 2.13 and CUDA 13, plus launch flags.
+- [SwarmUI vs ComfyUI: Which to Use and How to Run Them Together](https://furkangozukara.com/guides/swarmui-vs-comfyui/): SwarmUI generates through ComfyUI: same images, a 2% speed gap in our RTX 5090 test. Decision table, setup per install, shared models, multi-GPU, LAN sharing.
+- [ComfyUI: 1-Click Installer, Presets and Tutorials](https://furkangozukara.com/topics/comfyui/): Our maintained ComfyUI auto installer (Windows, Linux, RunPod, Massed Compute, SimplePod) with Sage Attention, Triton and ready presets, plus every ComfyUI tutorial, update log and preset release.
+
+## 🧩 Related SECourses apps and posts
+
+- **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**: ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models. ([guide](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/))
+- **[SwarmUI Auto Installer & Ultimate Image and Video Model Downloader](https://www.patreon.com/posts/114517862)**: SwarmUI auto installer with extensions plus a unified AI models downloader for SwarmUI, ComfyUI, Automatic1111 and Forge, with 105 ready SwarmUI presets. ([guide](https://furkangozukara.com/apps/swarmui-auto-installer-ultimate-image-and-video-model-downloader/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # tinyterraNodes
 
 *A selection of custom nodes for [ComfyUI](https://github.com/comfyanonymous/ComfyUI).*
